@@ -1,0 +1,15 @@
+{
+  "name": "gamemate-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Game matching and SNS service prototype",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node check.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.17.1"
+  }
+}
